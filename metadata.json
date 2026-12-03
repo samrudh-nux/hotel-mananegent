@@ -1,0 +1,6 @@
+{
+  "name": "Grand Meridian — Java OOP Hotel Management Studio",
+  "description": "Console-based Java OOP Hotel Management System with interactive live terminal simulator, UML class architecture, JUnit 5 test suite, and downloadable source project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

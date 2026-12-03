@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Cormorant Garamond", Georgia, serif;
+    --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    --background: #f7f5f0;
+    --surface: #ffffff;
+    --primary: #0f172a;
+    --accent: #b48a3e;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--background);
+    color: #0f172a;
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-sans-ui {
+    font-family: var(--font-sans);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes fontRiseReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+    letter-spacing: 0.04em;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    letter-spacing: -0.015em;
+  }
+}
+
+@keyframes goldShimmerText {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-font-rise {
+  animation: fontRiseReveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-font-rise-delayed {
+  animation: fontRiseReveal 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both;
+}
+
+.text-gold-shimmer {
+  background: linear-gradient(90deg, #b48a3e 0%, #ead098 50%, #b48a3e 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmerText 5s ease-in-out infinite;
+}
+
+.font-hover-track {
+  transition: letter-spacing 0.35s cubic-bezier(0.22, 1, 0.36, 1), color 0.25s ease;
+}
+
+.font-hover-track:hover {
+  letter-spacing: 0.03em;
+}
